@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Packages – WanderVista Travel Agency</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar">
+    <div class="nav-brand">🌍 WanderVista</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="packages.html" class="active">Packages</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+  </nav>
+
+  <!-- ========== PAGE HERO ========== -->
+  <div class="page-hero packages-hero">
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <h1>Our Travel <em>Packages</em></h1>
+      <p>Explore our carefully designed packages for every kind of traveller.</p>
+    </div>
+  </div>
+
+  <!-- ========== PACKAGES SECTION ========== -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Choose Your <span>Adventure</span></h2>
+      <p class="section-sub">All packages include visa assistance, travel insurance, and 24/7 support.</p>
+
+      <div class="pkg-cards">
+
+        <!-- Package 1 -->
+        <div class="pkg-card">
+          <div class="pkg-badge">Budget</div>
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600" alt="Mountain landscape budget travel destination"/>
+          <div class="pkg-body">
+            <h3>Budget Explorer</h3>
+            <p>Perfect for solo travellers and students looking for an affordable getaway.</p>
+            <ul class="pkg-list">
+              <li>✅ 5 Days / 4 Nights</li>
+              <li>✅ 1 Destination of choice</li>
+              <li>✅ 3-Star hotel stay</li>
+              <li>✅ Daily breakfast included</li>
+              <li>✅ Sightseeing (2 spots)</li>
+              <li>❌ Airport transfers not included</li>
+            </ul>
+            <div class="pkg-price">₹12,999 <span>/ person</span></div>
+            <button class="btn btn-primary" onclick="bookPackage('Budget Explorer')">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Package 2 -->
+        <div class="pkg-card featured">
+          <div class="pkg-badge popular">Most Popular</div>
+          <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=600" alt="Traveller with backpack looking at scenic view"/>
+          <div class="pkg-body">
+            <h3>Classic Voyager</h3>
+            <p>Our best-selling package combining comfort, culture, and cost-effectiveness.</p>
+            <ul class="pkg-list">
+              <li>✅ 7 Days / 6 Nights</li>
+              <li>✅ 2 Destinations</li>
+              <li>✅ 4-Star hotel stay</li>
+              <li>✅ Breakfast + Dinner</li>
+              <li>✅ Guided tours included</li>
+              <li>✅ Airport transfers included</li>
+            </ul>
+            <div class="pkg-price">₹28,999 <span>/ person</span></div>
+            <button class="btn btn-primary" onclick="bookPackage('Classic Voyager')">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Package 3 -->
+        <div class="pkg-card">
+          <div class="pkg-badge luxury">Luxury</div>
+          <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600" alt="Luxury resort swimming pool tropical destination"/>
+          <div class="pkg-body">
+            <h3>Luxury Escape</h3>
+            <p>Experience the pinnacle of travel with all-inclusive luxury amenities.</p>
+            <ul class="pkg-list">
+              <li>✅ 10 Days / 9 Nights</li>
+              <li>✅ 3 Destinations</li>
+              <li>✅ 5-Star hotel stay</li>
+              <li>✅ All meals included</li>
+              <li>✅ Private guided tours</li>
+              <li>✅ Spa access + Activities</li>
+            </ul>
+            <div class="pkg-price">₹65,999 <span>/ person</span></div>
+            <button class="btn btn-primary" onclick="bookPackage('Luxury Escape')">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Package 4 -->
+        <div class="pkg-card">
+          <div class="pkg-badge honeymoon">Honeymoon</div>
+          <img src="https://images.unsplash.com/photo-1439130490301-25e322d88054?w=600" alt="Couple on beach at sunset romantic honeymoon"/>
+          <div class="pkg-body">
+            <h3>Honeymoon Special</h3>
+            <p>Celebrate your love story in the most romantic destinations on Earth.</p>
+            <ul class="pkg-list">
+              <li>✅ 7 Days / 6 Nights</li>
+              <li>✅ 2 Romantic Destinations</li>
+              <li>✅ Couple suite (5-Star)</li>
+              <li>✅ All meals + Candle dinner</li>
+              <li>✅ Couple spa session</li>
+              <li>✅ Flower decoration & gift</li>
+            </ul>
+            <div class="pkg-price">₹55,000 <span>/ couple</span></div>
+            <button class="btn btn-primary" onclick="bookPackage('Honeymoon Special')">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Package 5 -->
+        <div class="pkg-card">
+          <div class="pkg-badge">Adventure</div>
+          <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?w=600" alt="Hikers trekking mountain adventure trail"/>
+          <div class="pkg-body">
+            <h3>Adventure Trek</h3>
+            <p>For the bold souls who seek thrill, altitude, and raw natural beauty.</p>
+            <ul class="pkg-list">
+              <li>✅ 8 Days / 7 Nights</li>
+              <li>✅ 2 Adventure Destinations</li>
+              <li>✅ Trekking & Camping</li>
+              <li>✅ Breakfast included</li>
+              <li>✅ Expert trek guides</li>
+              <li>✅ Safety gear provided</li>
+            </ul>
+            <div class="pkg-price">₹20,000 <span>/ person</span></div>
+            <button class="btn btn-primary" onclick="bookPackage('Adventure Trek')">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Package 6 -->
+        <div class="pkg-card">
+          <div class="pkg-badge">Family</div>
+          <img src="https://images.unsplash.com/photo-1488085061387-422e29b40080?w=600" alt="Family on vacation smiling at scenic location"/>
+          <div class="pkg-body">
+            <h3>Family Fun Pack</h3>
+            <p>Create lasting memories with your loved ones on a family-friendly tour.</p>
+            <ul class="pkg-list">
+              <li>✅ 6 Days / 5 Nights</li>
+              <li>✅ Family-friendly destinations</li>
+              <li>✅ 4-Star family rooms</li>
+              <li>✅ Breakfast + Lunch</li>
+              <li>✅ Theme park access</li>
+              <li>✅ Kids activities included</li>
+            </ul>
+            <div class="pkg-price">₹35,000 <span>/ family of 4</span></div>
+            <button class="btn btn-primary" onclick="bookPackage('Family Fun Pack')">Book Now</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h3>🌍 WanderVista</h3>
+        <p>Turning travel dreams into memories since 2005.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p>📧 info@wandervista.com</p>
+        <p>📞 +91 98765 43210</p>
+        <p>📍 Connaught Place, New Delhi</p>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <p>&copy; 2026 WanderVista Travel Agency. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
